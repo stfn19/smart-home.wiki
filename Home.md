@@ -1,0 +1,1 @@
+- create only fragments (don't use activities)
